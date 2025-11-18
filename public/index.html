@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐍 Snake Game - Azure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🐍 Snake Game - Prof Luiz Antonio</h1>
+            <div class="score-board">
+                <div class="score">Pontuação: <span id="score">0</span></div>
+                <div class="players">Jogadores Online: <span id="playerCount">1</span></div>
+            </div>
+        </header>
+
+        <main>
+            <div class="game-container">
+                <canvas id="gameCanvas" width="400" height="400"></canvas>
+                <div class="controls">
+                    <button id="upBtn">↑</button>
+                    <div class="horizontal-controls">
+                        <button id="leftBtn">←</button>
+                        <button id="rightBtn">→</button>
+                    </div>
+                    <button id="downBtn">↓</button>
+                </div>
+            </div>
+
+            <div class="game-info">
+                <div id="gameMessage" class="message"></div>
+                <div class="instructions">
+                    <h3>Como Jogar:</h3>
+                    <p>Use as setas ou botões para controlar a cobra</p>
+                    <p>Coma a comida vermelha para ganhar pontos</p>
+                    <p>Evite bater nas bordas e no próprio corpo</p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Deploy Azure Ready | Node.js + Socket.io</p>
+        </footer>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
